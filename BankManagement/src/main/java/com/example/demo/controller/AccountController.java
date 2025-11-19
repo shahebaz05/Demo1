@@ -14,12 +14,12 @@ public class AccountController {
 	public String getBalance(@PathVariable String bankType, 
 			@PathVariable String accountNo,
 			@PathVariable String password) {
-
+		
 		AccountServiceInterface asi = AccountFactory.fetchedBalance
 				(bankType, accountNo, password);
 		asi.readUserNamePassword();
 		asi.validatingUserNamePassword(accountNo,password);
-		return asi.getBalance();
+		return asi.getBalance()+"Hello";
 
 	}
 }
