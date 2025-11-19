@@ -19,7 +19,7 @@ public class AccountController {
 				(bankType, accountNo, password);
 		asi.readUserNamePassword();
 		asi.validatingUserNamePassword(accountNo,password);
-		return asi.getBalance()+"Hello";
+		return asi.getBalance()+"Hello jhafbafb";
 
 	}
 }
